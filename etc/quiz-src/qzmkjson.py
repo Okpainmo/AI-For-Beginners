@@ -6,6 +6,8 @@ from copy import deepcopy
 
 from matplotlib.cbook import ls_mapper
 
+import utils.transport
+import utils.session
 def mk_id(s): # convert from 4B/4E to numeric lesson id
     lesson_no = int(s[:-1])
     return lesson_no + (100 if s[-1]=='B' else 200)
